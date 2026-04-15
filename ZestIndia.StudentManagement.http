@@ -1,0 +1,6 @@
+@ZestIndia.StudentManagement_HostAddress = http://localhost:5220
+
+GET {{ZestIndia.StudentManagement_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
